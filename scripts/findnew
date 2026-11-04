@@ -1,0 +1,8 @@
+#!/bin/bash
+# SPDX-License-Identifier: 0BSD
+
+BASEDIR="$(dirname "$0")"
+
+comm -13 \
+	<(find $BASEDIR/../ -name \*.crt -or -name \*.der | sed -e 's:\.der$:.crt:g' -e 's:.*/::g' | sort) \
+	<(ls "$1" | sort)
