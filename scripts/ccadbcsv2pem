@@ -5,7 +5,6 @@ import argparse
 import csv
 import os
 import pathlib
-import sys
 
 ap = argparse.ArgumentParser()
 ap.add_argument("csvs", nargs="+")
